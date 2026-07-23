@@ -1,9 +1,9 @@
-# Commit 0025
+# Commit 0026
 
 ## Added
-- Decision/Thesis Scorecard.md
-- Decision/Prediction Log.md
-- Decision/Thesis Review Workflow.md
+- Timeline/Catalyst Tracker.md
+- Timeline/Earnings History.md
+- Decision/Thesis Invalidation Checklist.md
 
 ## Next
-Create Timeline framework, Catalyst Tracker, and Thesis Invalidation Checklist.
+Integrate company notes with catalyst timelines, evidence references, and scorecards.
