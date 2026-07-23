@@ -1,9 +1,9 @@
-# Commit 0009
+# Commit 0010
 
 ## Updated
 
-- Companies/ServiceNow.md (expanded)
+- Companies/Palantir.md (expanded)
 
 ## Next
 
-Expand Palantir into a complete knowledge article covering Ontology, AIP, commercial strategy and decision-layer thesis.
+Expand Tesla with Physical AI, Optimus, Robotaxi, and AI infrastructure thesis.
