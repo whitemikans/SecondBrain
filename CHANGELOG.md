@@ -1,9 +1,9 @@
-# Commit 0024
+# Commit 0025
 
 ## Added
-- Knowledge/Claim Registry.md
-- Knowledge/Assumption Registry.md
-- Knowledge/Evidence Quality Framework.md
+- Decision/Thesis Scorecard.md
+- Decision/Prediction Log.md
+- Decision/Thesis Review Workflow.md
 
 ## Next
-Create Thesis Scorecard, Prediction Log, and Thesis Review workflow.
+Create Timeline framework, Catalyst Tracker, and Thesis Invalidation Checklist.
