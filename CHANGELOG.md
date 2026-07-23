@@ -1,12 +1,11 @@
-# Commit 0032
+# Commit 0033
 
 ## Expanded
-- Theory/Context Flywheel.md
+- Theory/Neutral Platform.md
 
 ## Focus
-Rebuilt Context Flywheel as a flagship theory document with precise definitions,
-industry case studies, moat comparisons, evidence framework, and invalidation criteria.
+Expanded Neutral Platform into a flagship theory with definitions, comparisons,
+investment framework, company mapping, and links to Context Flywheel.
 
 ## Next
-Expand Neutral Platform into a companion flagship theory and formally connect it
-to Context Flywheel and AI Three Layer Model.
+Create an integrated AI Investment Thesis document unifying all core theories.
