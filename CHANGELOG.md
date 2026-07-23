@@ -1,15 +1,15 @@
-# Commit 0006
-
-## Added
-
-- Companies/Tesla.md
-- Companies/Micron.md
-- Companies/SK hynix.md
+# Commit 0007
 
 ## Updated
 
-- Companies/ServiceNow.md
+- Theory/Context Flywheel.md
+
+## Added
+
+- Decision/DecisionLog.md
+- Decision/Hypothesis.md
+- Decision/LearningLog.md
 
 ## Next
 
-Expand Context Flywheel and begin DecisionLog structure.
+Expand Neutral Platform and AI Three Layer Model with detailed enterprise examples.

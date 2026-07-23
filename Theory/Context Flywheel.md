@@ -2,8 +2,8 @@
 id: context-flywheel
 title: Context Flywheel
 type: theory
-status: draft
-tags: [ai, context]
+status: active
+tags: [ai, strategy]
 related:
   - Neutral Platform
   - AI Three Layer Model
@@ -12,28 +12,27 @@ related:
 # Context Flywheel
 
 ## Summary
-Competitive advantage in the AI era compounds through a continuous improvement loop built on high-quality context rather than raw data volume alone.
+The central hypothesis of this repository is that the primary durable competitive advantage in the AI era is not simply owning more data, but continuously acquiring **higher-quality context**.
 
-## Core Idea
+## Flywheel
 
-The flywheel consists of:
+1. Access more context.
+2. Improve AI understanding.
+3. Produce better decisions.
+4. Deliver better outcomes.
+5. Earn more trust.
+6. Gain access to even richer context.
 
-1. Access to diverse context
-2. Better AI reasoning
-3. Better decisions
-4. Better outcomes
-5. Increased trust
-6. Greater access to context
+The cycle compounds over time.
 
-Each successful cycle improves the next.
+## Strategic Consequences
 
-## Implications
+- Context becomes a strategic asset.
+- Neutral platforms accelerate context acquisition.
+- Enterprise workflow software may become more valuable because it sits where business context is created.
 
-- Context quality becomes a strategic asset.
-- Neutral orchestration increases available context.
-- Companies participating in many workflows have stronger flywheels.
+## Research Questions
 
-## Open Questions
-
-- How should context quality be measured?
-- Which industries compound context the fastest?
+- Which companies expand context fastest?
+- Which products increase trust?
+- Which moats strengthen every iteration?
