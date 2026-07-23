@@ -1,12 +1,14 @@
-# Commit 0037
+# Commit 0038
 
 ## Added
-- Knowledge/AI Industry Dashboard.md
-- Knowledge/Cross-Company Comparison Matrix.md
-- Knowledge/AI Value Chain.md
+- Companies/NVIDIA.md
+- Companies/Broadcom.md
+- Companies/TSMC.md
 
 ## Focus
-Added cross-industry and cross-company views to improve strategic comparison and portfolio research.
+Added foundational AI infrastructure company profiles aligned with the repository's
+evaluation framework and theory stack.
 
 ## Next
-Expand company profiles with quantitative scorecards linked to the dashboard.
+Deepen these profiles with evidence timelines, scorecards, competitive comparisons,
+and decision logs.
