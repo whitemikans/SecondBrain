@@ -1,11 +1,10 @@
-# Commit 0033
+# Commit 0034
 
-## Expanded
-- Theory/Neutral Platform.md
+## Added
+- Knowledge/AI Investment Master Thesis.md
 
 ## Focus
-Expanded Neutral Platform into a flagship theory with definitions, comparisons,
-investment framework, company mapping, and links to Context Flywheel.
+Unified the repository's major theories into a single master investment framework.
 
 ## Next
-Create an integrated AI Investment Thesis document unifying all core theories.
+Create an AI Company Evaluation Framework that operationalizes the master thesis into a repeatable scoring methodology.
