@@ -1,9 +1,9 @@
-# Commit 0015
+# Commit 0016
 
 ## Added
-- Knowledge/Thesis Evolution.md
-- Knowledge/AI Timeline.md
-- Decision/Review Cadence.md
+- Knowledge/Moat Framework.md
+- Knowledge/Company Comparison Framework.md
+- Standards/Company Scorecard.md
 
 ## Next
-Create Company Comparison Framework and Moat Analysis framework.
+Add Industry Maps and AI Value Chain documentation.
