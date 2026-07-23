@@ -2,48 +2,38 @@
 id: investment-philosophy
 title: Investment Philosophy
 type: knowledge
-status: draft
-tags: [investment, ai]
+status: active
 ---
 
 # Investment Philosophy
 
-## Summary
-This document defines the long-term investment philosophy that guides every research note and investment decision in this repository.
+## Investment Objective
 
-## Objective
-The goal is not to maximize short-term returns, but to compound capital by correctly identifying long-duration structural trends.
+Compound capital by identifying long-duration structural winners before broad market consensus.
 
-## Core Principles
+## Guiding Principles
 
-### 1. Invest in long-term technological shifts
-Focus on secular changes rather than quarterly noise.
+### Think in decades
+Temporary market sentiment should not outweigh structural change.
 
-### 2. Understand before buying
-Investment follows understanding. Reading earnings calls, strategy documents, product direction, and competitive positioning comes before valuation.
+### Build written theses
+Every investment should have a documented rationale that can later be reviewed.
 
-### 3. Thesis-driven investing
-Every position must have a written investment thesis. Price movements alone never constitute a thesis.
+### Prefer primary evidence
+Favor earnings calls, official documentation, customer stories and technical material over commentary.
 
-### 4. Update beliefs with evidence
-A thesis is neither permanent nor emotional. New evidence should strengthen, weaken, or invalidate it.
+### Continuously update
+The objective is not to defend previous opinions but to improve them.
 
-### 5. Separate facts from interpretation
-Research notes should clearly distinguish:
-- Facts
-- Interpretation
-- Hypotheses
-- Decisions
-
-## Research Pipeline
+## Decision Loop
 
 Observation
 → Research
 → Thesis
-→ Decision
+→ Position
 → Review
-→ Learning
+→ Refined Thesis
 
-## Related
-- [[Decision Framework]]
-- [[Research Method]]
+## Success Metric
+
+A successful process produces better decisions over time, regardless of short-term market volatility.

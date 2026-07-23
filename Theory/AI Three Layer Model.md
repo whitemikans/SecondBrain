@@ -2,30 +2,47 @@
 id: ai-three-layer-model
 title: AI Three Layer Model
 type: theory
-status: draft
-related:
-  - Context Flywheel
-  - Neutral Platform
+status: active
 ---
 
 # AI Three Layer Model
 
-## Summary
+## Overview
 
-A working hypothesis describing enterprise AI as three complementary layers.
+A working framework for analyzing enterprise AI.
 
 ## Layer 1 — Decision
 
-Transforms context into strategic decisions.
+Purpose:
+Convert enterprise context into strategic decisions.
+
+Typical capabilities:
+- reasoning
+- planning
+- optimization
 
 ## Layer 2 — Orchestration
 
-Coordinates AI agents, governance, workflows, and execution.
+Purpose:
+Coordinate AI agents, workflows, governance and execution.
+
+Typical capabilities:
+- routing
+- policy enforcement
+- workflow management
+- audit
 
 ## Layer 3 — Specialists
 
-Domain-specific AI systems performing specialized work.
+Purpose:
+Execute domain-specific work.
 
-## Notes
+Examples:
+- Marketing AI
+- Security AI
+- Coding AI
+- Logistics AI
 
-Companies may span multiple layers, but understanding the dominant layer improves competitive analysis.
+## Research Questions
+
+Can one company dominate multiple layers, or will specialization prevail?

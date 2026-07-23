@@ -2,32 +2,34 @@
 id: neutral-platform
 title: Neutral Platform
 type: theory
-status: draft
+status: active
+tags: [ai, platform, strategy]
 related:
   - Context Flywheel
+  - AI Three Layer Model
 ---
 
 # Neutral Platform
 
 ## Summary
+A Neutral Platform does not attempt to replace every enterprise system. Instead, it creates value by connecting heterogeneous systems, governing AI agents, and enabling trusted workflow execution.
 
-Neutral platforms maximize optionality by connecting heterogeneous systems instead of replacing them.
+## Design Principles
 
-## Characteristics
+1. Vendor agnostic
+2. Open integrations
+3. Governance and auditability
+4. Shared enterprise context
+5. Workflow orchestration
 
-- Vendor agnostic
-- Open integration
-- Governance
-- Shared context
-- Workflow orchestration
+## Why Neutrality Matters
 
-## Investment Thesis
+Every additional integration increases available context and makes the platform more valuable. This creates a reinforcing relationship with the Context Flywheel.
 
-A neutral platform gains value as connected systems increase because every integration enriches available context.
+## Evaluation Checklist
 
-## Examples
-
-Future company analyses should evaluate:
-- Ecosystem neutrality
 - Integration breadth
-- Governance capabilities
+- Ecosystem openness
+- Governance capability
+- Workflow penetration
+- Customer switching costs
