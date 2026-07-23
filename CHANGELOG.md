@@ -1,9 +1,9 @@
-# Commit 0023
+# Commit 0024
 
 ## Added
-- Knowledge/Knowledge Graph.md
-- Knowledge/Permanent Note Lifecycle.md
-- Standards/Linking Convention.md
+- Knowledge/Claim Registry.md
+- Knowledge/Assumption Registry.md
+- Knowledge/Evidence Quality Framework.md
 
 ## Next
-Introduce Claim Registry, Assumption Registry, and Evidence Quality framework.
+Create Thesis Scorecard, Prediction Log, and Thesis Review workflow.
