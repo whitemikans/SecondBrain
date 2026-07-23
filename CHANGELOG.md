@@ -1,9 +1,7 @@
-# Commit 0010
+# Commit 0011
 
 ## Updated
-
-- Companies/Palantir.md (expanded)
+- Companies/Tesla.md (expanded)
 
 ## Next
-
-Expand Tesla with Physical AI, Optimus, Robotaxi, and AI infrastructure thesis.
+Expand Micron and SK hynix with AI memory thesis, HBM roadmap, competitive landscape, and investment framework.
