@@ -1,9 +1,10 @@
-# Commit 0041
+# Commit 0042
 
-## Expanded
-- Companies/ServiceNow.md
-- Companies/Palantir.md
+## Added
+- Portfolio/Core Holdings.md
+- Portfolio/Watchlist.md
+- Portfolio/Allocation History.md
+- Portfolio/Investment Journal.md
 
 ## Focus
-Upgraded both companies to research_v2 with standardized evidence, KPI,
-competitive landscape, and decision workflow sections.
+Added portfolio management layer linking research, conviction, and capital allocation.
