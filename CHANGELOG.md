@@ -1,13 +1,12 @@
-# Commit 0036
+# Commit 0037
 
 ## Added
-- Knowledge/Enterprise AI Playbook.md
-- Knowledge/Semiconductor Playbook.md
-- Knowledge/Physical AI Playbook.md
+- Knowledge/AI Industry Dashboard.md
+- Knowledge/Cross-Company Comparison Matrix.md
+- Knowledge/AI Value Chain.md
 
 ## Focus
-Introduced industry playbooks that translate the master investment thesis into
-sector-specific research frameworks.
+Added cross-industry and cross-company views to improve strategic comparison and portfolio research.
 
 ## Next
-Create industry dashboards and cross-company comparison matrices.
+Expand company profiles with quantitative scorecards linked to the dashboard.
