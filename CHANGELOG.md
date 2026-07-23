@@ -1,11 +1,11 @@
-# Commit 0049
+# Commit 0050
 
 ## Added
-- Agents/Research Agent.md
-- Agents/Earnings Agent.md
-- Agents/Portfolio Agent.md
-- Agents/Knowledge Curator.md
+- Operating System.md
+- Architecture.md
+- Roadmap.md
+- Getting Started.md
 
 ## Focus
-Introduced role-based agent specifications to support future multi-agent
-research and portfolio workflows.
+Established the top-level operating manual describing architecture, workflows,
+roadmap, and onboarding for the Second Brain platform.
