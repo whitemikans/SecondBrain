@@ -1,14 +1,15 @@
-# Commit 0045
+# Commit 0046
 
 ## Added
-- Automation/Daily Review Workflow.md
-- Automation/Earnings Processing Workflow.md
-- Automation/Research Inbox.md
-- Automation/Knowledge Processing Pipeline.md
+- Metadata/Schema.md
+- Indexes/Companies Index.md
+- Indexes/Theories Index.md
+- Indexes/Evidence Index.md
+- Indexes/Portfolio Index.md
 
 ## Focus
-Added automation-ready operational workflows connecting research capture,
-analysis, dashboards, and portfolio management.
+Established common metadata standards and index pages to support Obsidian,
+Dataview, and scalable knowledge management.
 
 ## Next
-Introduce metadata standards and Dataview-ready indexes for Obsidian automation.
+Create Dataview-ready query examples and maintenance workflows.
