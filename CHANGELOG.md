@@ -1,12 +1,14 @@
-# Commit 0044
+# Commit 0045
 
 ## Added
-- Dashboard/Evidence Dashboard.md
-- Dashboard/Company KPI Dashboard.md
-- Dashboard/Portfolio Dashboard.md
+- Automation/Daily Review Workflow.md
+- Automation/Earnings Processing Workflow.md
+- Automation/Research Inbox.md
+- Automation/Knowledge Processing Pipeline.md
 
 ## Focus
-Introduced dashboard layer for monitoring evidence, KPIs, and portfolio health.
+Added automation-ready operational workflows connecting research capture,
+analysis, dashboards, and portfolio management.
 
 ## Next
-Create automation-ready review workflows linking dashboards with templates and company notes.
+Introduce metadata standards and Dataview-ready indexes for Obsidian automation.
