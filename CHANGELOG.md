@@ -1,9 +1,9 @@
-# Commit 0022
+# Commit 0023
 
 ## Added
-- Knowledge/AI Decision Dashboard Specification.md
-- Standards/Evidence Linking Standard.md
-- Decision/Research Queue.md
+- Knowledge/Knowledge Graph.md
+- Knowledge/Permanent Note Lifecycle.md
+- Standards/Linking Convention.md
 
 ## Next
-Create Knowledge Graph conventions and permanent note lifecycle documentation.
+Introduce Claim Registry, Assumption Registry, and Evidence Quality framework.
