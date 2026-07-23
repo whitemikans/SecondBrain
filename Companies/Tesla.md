@@ -3,72 +3,70 @@ id: tesla
 title: Tesla
 type: company
 status: active
-tags: [company, physical-ai, robotics]
 related:
+  - Physical AI
   - AI Three Layer Model
   - Context Flywheel
 ---
 
 # Tesla
 
-## Executive Summary
+## Investment Thesis
 
-Working hypothesis: Tesla is the leading candidate for the Physical AI layer. Unlike enterprise software companies, Tesla combines AI software, robotics, manufacturing and real-world deployment into a single feedback system.
+Tesla is evolving from an EV manufacturer into a Physical AI platform.
+Its long-term moat comes from combining real-world data, vertically integrated
+hardware, AI software, manufacturing, and robotics.
 
-## Business Overview
-
-Major business segments:
+## Business Pillars
 
 - Electric Vehicles
 - Energy Generation & Storage
 - Full Self-Driving (FSD)
-- Robotaxi
-- Optimus humanoid robot
-- AI infrastructure
+- Optimus
+- Robotaxi Network
+- AI Infrastructure
 
 ## Physical AI Thesis
 
-Tesla's advantage comes from integrating perception, planning, hardware, manufacturing and fleet learning.
+Robots and autonomous vehicles continuously generate real-world operational
+context. That context improves AI models, which improves autonomy, creating a
+physical version of the Context Flywheel.
 
-Potential flywheel:
+## Core Moats
 
-1. More deployed vehicles and robots
-2. More real-world operational data
-3. Better AI models
-4. Better products
-5. More deployments
-
-## Competitive Advantages
-
-- Massive real-world data collection
+- Fleet-scale driving data
 - Vertical integration
 - Manufacturing expertise
-- Robotics platform
-- Strong engineering culture
+- Custom AI hardware
+- Brand and ecosystem
+
+## Evidence Tracker
+
+| Date | Evidence | Impact | Confidence |
+|---|---|---|---|
+| | FSD performance improvements | High | Pending |
+| | Optimus production milestones | High | Pending |
+| | Robotaxi expansion | High | Pending |
+| | Energy storage growth | Medium | Pending |
+
+## Catalyst Checklist
+
+- Quarterly deliveries
+- Earnings
+- FSD releases
+- Robotaxi launches
+- Optimus demonstrations
+- Energy business updates
 
 ## Risks
 
-- Slower autonomous driving adoption
-- Robotics commercialization delays
-- Regulatory uncertainty
-- Capital intensity
-- Increased competition
-
-## Evidence to Track
-
-- FSD performance
-- Robotaxi rollout
-- Optimus production
-- Energy business growth
-- AI compute investments
+- Regulatory delays
+- Robotaxi adoption slower than expected
+- Optimus commercialization delays
+- Automotive margin pressure
 
 ## Open Questions
 
-1. Can Optimus become a mass-market industrial robot?
-2. Will Robotaxi economics outperform ownership?
-3. Does Tesla's physical deployment create a durable AI moat?
-
-## Related Notes
-
-- [[AI Three Layer Model]]
-- [[Context Flywheel]]
+- When will Optimus reach commercial scale?
+- How valuable will Robotaxi network effects become?
+- Can Energy become a major profit center?

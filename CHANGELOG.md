@@ -1,11 +1,12 @@
-# Commit 0028
+# Commit 0029
 
 ## Expanded
-- Companies/Palantir.md
+- Companies/Tesla.md
 
 ## Focus
-Aligned the company profile with the standard research format:
-thesis, platforms, competitive advantages, evidence, catalysts, risks and open questions.
+Standardized Tesla using the common company research structure with
+investment thesis, business pillars, evidence tracker, catalysts, risks,
+and open questions.
 
 ## Next
-Expand Companies/Tesla.md using the same structure.
+Expand Micron.md and SK hynix.md with AI Memory Thesis integration.
