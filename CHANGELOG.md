@@ -1,9 +1,9 @@
-# Commit 0014
+# Commit 0015
 
 ## Added
-- Knowledge/Portfolio Framework.md
-- Knowledge/Conviction Scoring.md
-- Standards/Company Review Checklist.md
+- Knowledge/Thesis Evolution.md
+- Knowledge/AI Timeline.md
+- Decision/Review Cadence.md
 
 ## Next
-Build Timeline and Thesis Evolution modules for tracking how ideas change over time.
+Create Company Comparison Framework and Moat Analysis framework.
