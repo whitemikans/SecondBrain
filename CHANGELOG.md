@@ -1,12 +1,11 @@
-# Commit 0029
+# Commit 0030
 
 ## Expanded
-- Companies/Tesla.md
+- Companies/Micron.md
+- Companies/SK hynix.md
 
 ## Focus
-Standardized Tesla using the common company research structure with
-investment thesis, business pillars, evidence tracker, catalysts, risks,
-and open questions.
+Integrated the AI Memory Thesis into both company profiles with common research sections.
 
 ## Next
-Expand Micron.md and SK hynix.md with AI Memory Thesis integration.
+Deeply expand AI Memory Thesis with HBM ecosystem, packaging, and Physical AI demand.

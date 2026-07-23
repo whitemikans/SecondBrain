@@ -3,37 +3,53 @@ id: sk-hynix
 title: SK hynix
 type: company
 status: active
-tags: [memory,hbm,ai]
 related:
-- AI Memory Thesis
+  - AI Memory Thesis
 ---
 
 # SK hynix
 
-## Executive Summary
-
-Current working hypothesis: SK hynix is the technology leader in HBM.
-
 ## Investment Thesis
 
-- HBM leadership
-- Advanced packaging
-- Strong AI accelerator exposure
+SK hynix is a leader in HBM and one of the primary suppliers for cutting-edge AI
+accelerators. Leadership in packaging integration and execution is central to
+its competitive advantage.
+
+## Product Portfolio
+
+- HBM
+- DRAM
+- NAND
 
 ## Competitive Advantages
 
-- Early HBM execution
-- Manufacturing know-how
-- Customer relationships
+- HBM leadership
+- Strong AI accelerator relationships
+- Advanced packaging execution
+- Manufacturing expertise
+
+## Evidence Tracker
+
+| Date | Evidence | Impact | Confidence |
+|---|---|---|---|
+| | HBM4 roadmap | High | Pending |
+| | Capacity expansion | High | Pending |
+| | Next-generation packaging | High | Pending |
+
+## Catalysts
+
+- HBM roadmap updates
+- Customer qualification
+- Earnings
+- AI infrastructure investment
 
 ## Risks
 
-- Customer concentration
-- Capacity constraints
-- Competitive catch-up
+- Competitor catch-up
+- Manufacturing delays
+- Memory cycle downturn
 
-## Evidence to Track
+## Open Questions
 
-- HBM market share
-- Packaging capacity
-- AI accelerator demand
+- Can SK hynix sustain HBM leadership?
+- What share of future Physical AI memory demand can it capture?
