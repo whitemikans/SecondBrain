@@ -1,9 +1,9 @@
-# Commit 0016
+# Commit 0017
 
 ## Added
-- Knowledge/Moat Framework.md
-- Knowledge/Company Comparison Framework.md
-- Standards/Company Scorecard.md
+- Knowledge/AI Value Chain.md
+- Knowledge/Industry Maps.md
+- Knowledge/AI Ecosystem.md
 
 ## Next
-Add Industry Maps and AI Value Chain documentation.
+Create Decision Playbooks, Risk Framework, and Portfolio Review templates.
