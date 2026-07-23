@@ -1,9 +1,9 @@
-# Commit 0013
+# Commit 0014
 
 ## Added
-- Knowledge/AI Investment Framework.md
-- Knowledge/Research Workflow.md
-- Standards/Earnings Review Template.md
+- Knowledge/Portfolio Framework.md
+- Knowledge/Conviction Scoring.md
+- Standards/Company Review Checklist.md
 
 ## Next
-Create Portfolio Framework and Conviction Scoring model.
+Build Timeline and Thesis Evolution modules for tracking how ideas change over time.
