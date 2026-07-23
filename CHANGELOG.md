@@ -1,11 +1,11 @@
-# Commit 0003
+# Commit 0004
 
 ## Added
 
-- Knowledge/Investment Philosophy.md
-- Knowledge/Decision Framework.md
-- Knowledge/Research Method.md
+- Theory/Context Flywheel.md
+- Theory/Neutral Platform.md
+- Theory/AI Three Layer Model.md
 
 ## Next
 
-Start Context Flywheel and Neutral Platform.
+Expand Investment Philosophy and begin Company Encyclopedia (ServiceNow).
