@@ -1,11 +1,12 @@
-# Commit 0039
+# Commit 0040
 
 ## Expanded
-- Companies/NVIDIA.md
+- Companies/Broadcom.md
+- Companies/TSMC.md
 
 ## Focus
-Upgraded NVIDIA into a research-grade company note with evidence tracking,
-competitive landscape, KPI dashboard, decision log, and thesis review workflow.
+Upgraded Broadcom and TSMC to research_v2 with evidence tracking,
+competitive landscape, KPI dashboards, and decision logs.
 
 ## Next
-Apply the same research template to Broadcom and TSMC.
+Upgrade ServiceNow and Palantir to the same research_v2 standard.
