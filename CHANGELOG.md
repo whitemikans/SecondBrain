@@ -1,16 +1,14 @@
-# Commit 0001
+# Commit 0002
 
 ## Added
-
-- README.md
-- AGENTS.md
-
-## Purpose
-
-Initialize the repository architecture and define governance for future AI updates.
-
-## Next Commit
 
 - SYSTEM.md
 - PROFILE.md
 - INDEX.md
+- Standards/Markdown.md
+- Standards/YAML.md
+
+## Next
+
+Begin core knowledge:
+- Investment Philosophy
