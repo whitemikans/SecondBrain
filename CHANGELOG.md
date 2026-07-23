@@ -1,11 +1,11 @@
-# Commit 0048
+# Commit 0049
 
 ## Added
-- AI/Prompt Library.md
-- AI/Research Playbooks.md
-- AI/Prompt Templates.md
-- AI/Agent Workflows.md
+- Agents/Research Agent.md
+- Agents/Earnings Agent.md
+- Agents/Portfolio Agent.md
+- Agents/Knowledge Curator.md
 
 ## Focus
-Established an AI operations layer with reusable prompts, research playbooks,
-workflow templates, and recommended responsibilities for multiple AI systems.
+Introduced role-based agent specifications to support future multi-agent
+research and portfolio workflows.
