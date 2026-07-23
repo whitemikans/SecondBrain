@@ -1,10 +1,9 @@
-# Commit 0020
-
-## Updated
-- Theory/Neutral Platform.md
+# Commit 0021
 
 ## Added
-- Knowledge/Company Relationship Map.md
+- Decision/Evidence Registry.md
+- Decision/Thesis Dependency Map.md
+- Knowledge/Research Backlog.md
 
 ## Next
-Begin building Decision OS with evidence registry and thesis dependency maps.
+Integrate evidence registry with company notes and build an AI Decision Dashboard specification.
