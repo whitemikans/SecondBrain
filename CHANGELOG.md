@@ -1,14 +1,11 @@
-# Commit 0002
+# Commit 0003
 
 ## Added
 
-- SYSTEM.md
-- PROFILE.md
-- INDEX.md
-- Standards/Markdown.md
-- Standards/YAML.md
+- Knowledge/Investment Philosophy.md
+- Knowledge/Decision Framework.md
+- Knowledge/Research Method.md
 
 ## Next
 
-Begin core knowledge:
-- Investment Philosophy
+Start Context Flywheel and Neutral Platform.
