@@ -1,9 +1,9 @@
-# Commit 0021
+# Commit 0022
 
 ## Added
-- Decision/Evidence Registry.md
-- Decision/Thesis Dependency Map.md
-- Knowledge/Research Backlog.md
+- Knowledge/AI Decision Dashboard Specification.md
+- Standards/Evidence Linking Standard.md
+- Decision/Research Queue.md
 
 ## Next
-Integrate evidence registry with company notes and build an AI Decision Dashboard specification.
+Create Knowledge Graph conventions and permanent note lifecycle documentation.
