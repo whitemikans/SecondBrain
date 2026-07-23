@@ -5,44 +5,15 @@ type: theory
 status: active
 ---
 
-# AI Three Layer Model
+# AI Three Layer Model (Expanded)
 
-## Overview
+| Layer | Purpose | Example |
+|---|---|---|
+| Decision | Decide what should happen | Palantir |
+| Orchestration | Coordinate execution | ServiceNow |
+| Specialist | Execute domain work | Vertical AI |
+| Physical AI | Execute in the real world | Tesla |
 
-A working framework for analyzing enterprise AI.
+## Notes
 
-## Layer 1 — Decision
-
-Purpose:
-Convert enterprise context into strategic decisions.
-
-Typical capabilities:
-- reasoning
-- planning
-- optimization
-
-## Layer 2 — Orchestration
-
-Purpose:
-Coordinate AI agents, workflows, governance and execution.
-
-Typical capabilities:
-- routing
-- policy enforcement
-- workflow management
-- audit
-
-## Layer 3 — Specialists
-
-Purpose:
-Execute domain-specific work.
-
-Examples:
-- Marketing AI
-- Security AI
-- Coding AI
-- Logistics AI
-
-## Research Questions
-
-Can one company dominate multiple layers, or will specialization prevail?
+Companies may span multiple layers, but identifying the dominant layer improves competitive analysis and prevents false comparisons.

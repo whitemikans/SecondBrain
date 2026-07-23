@@ -1,9 +1,8 @@
-# Commit 0018
+# Commit 0019
 
-## Added
-- Knowledge/Risk Framework.md
-- Decision/Investment Playbook.md
-- Standards/Portfolio Review Template.md
+## Updated
+- Theory/Context Flywheel.md
+- Theory/AI Three Layer Model.md
 
 ## Next
-Expand core theory documents with real examples and cross-links.
+Expand Neutral Platform with ecosystem case studies and create Company Relationship Map.
