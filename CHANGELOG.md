@@ -1,9 +1,13 @@
-# Commit 0035
+# Commit 0036
 
 ## Added
-- Knowledge/AI Company Evaluation Framework.md
-- Standards/Company Scoring Rubric.md
-- Decision/Capital Allocation Framework.md
+- Knowledge/Enterprise AI Playbook.md
+- Knowledge/Semiconductor Playbook.md
+- Knowledge/Physical AI Playbook.md
+
+## Focus
+Introduced industry playbooks that translate the master investment thesis into
+sector-specific research frameworks.
 
 ## Next
-Build industry playbooks (Enterprise AI, Semiconductors, Physical AI) using the master framework.
+Create industry dashboards and cross-company comparison matrices.
