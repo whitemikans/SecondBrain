@@ -1,11 +1,11 @@
-# Commit 0004
+# Commit 0005
 
 ## Added
 
-- Theory/Context Flywheel.md
-- Theory/Neutral Platform.md
-- Theory/AI Three Layer Model.md
+- Companies/ServiceNow.md
+- Companies/Palantir.md
+- Standards/Company Template.md
 
 ## Next
 
-Expand Investment Philosophy and begin Company Encyclopedia (ServiceNow).
+Expand ServiceNow and begin Tesla, Micron, SK hynix.
