@@ -1,7 +1,11 @@
-# Commit 0011
+# Commit 0012
 
 ## Updated
-- Companies/Tesla.md (expanded)
+- Companies/Micron.md
+- Companies/SK hynix.md
+
+## Added
+- Theory/AI Memory Thesis.md
 
 ## Next
-Expand Micron and SK hynix with AI memory thesis, HBM roadmap, competitive landscape, and investment framework.
+Create AI Investment Framework linking theories, companies and decision process.

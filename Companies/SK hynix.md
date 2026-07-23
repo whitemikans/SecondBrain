@@ -2,17 +2,38 @@
 id: sk-hynix
 title: SK hynix
 type: company
-status: draft
+status: active
+tags: [memory,hbm,ai]
+related:
+- AI Memory Thesis
 ---
 
 # SK hynix
 
-## Working Thesis
+## Executive Summary
 
-Technology leadership in HBM is the primary research topic.
+Current working hypothesis: SK hynix is the technology leader in HBM.
 
-Monitor:
-- HBM market share
-- Packaging
+## Investment Thesis
+
+- HBM leadership
+- Advanced packaging
+- Strong AI accelerator exposure
+
+## Competitive Advantages
+
+- Early HBM execution
+- Manufacturing know-how
+- Customer relationships
+
+## Risks
+
 - Customer concentration
-- Manufacturing capacity
+- Capacity constraints
+- Competitive catch-up
+
+## Evidence to Track
+
+- HBM market share
+- Packaging capacity
+- AI accelerator demand
