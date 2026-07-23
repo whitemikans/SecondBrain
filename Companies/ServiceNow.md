@@ -3,60 +3,56 @@ id: servicenow
 title: ServiceNow
 type: company
 status: active
+version: research_v2
 related:
-  - Context Flywheel
-  - Neutral Platform
-  - AI Three Layer Model
+- Context Flywheel
+- Neutral Platform
+- AI Three Layer Model
 ---
 
 # ServiceNow
 
-## Investment Thesis
+## Executive Summary
+ServiceNow aims to become the orchestration layer for enterprise AI through workflows,
+governance, and cross-platform integration.
 
-ServiceNow is primarily an AI orchestration platform rather than a foundation model company.
-Its long-term advantage comes from coordinating enterprise workflows, AI agents, governance,
-and execution across heterogeneous systems.
+## Long-term Thesis
+- AI agents require orchestration.
+- Workflow data compounds context.
+- Neutral integrations strengthen adoption.
+- Governance becomes increasingly valuable.
 
-## Core Moats
+## Competitive Landscape
 
-- Workflow standardization
-- Deep enterprise integrations
-- High switching costs
-- Governance and audit trails
-- Expanding partner ecosystem
-
-## Context Flywheel
-
-Enterprise workflows
-→ Better operational context
-→ Better AI recommendations
-→ Better business outcomes
-→ Higher customer trust
-→ More workflow adoption
+| Company | Relationship |
+|---|---|
+| Microsoft | Platform partner & competitor |
+| Salesforce | Workflow competitor |
+| Palantir | Complementary decision layer |
+| Atlassian | Adjacent workflow |
 
 ## Evidence Tracker
 
 | Date | Evidence | Impact | Confidence |
 |---|---|---|---|
 | | AI Control Tower adoption | High | Pending |
-| | Action Fabric expansion | High | Pending |
-| | Large strategic partnerships | Medium | Pending |
+| | Workflow AI expansion | High | Pending |
+| | Partner ecosystem growth | Medium | Pending |
 
-## Catalyst Checklist
+## KPI Dashboard
+- Subscription revenue
+- Remaining performance obligations
+- AI workflow adoption
+- Net retention
 
-- Quarterly earnings
-- Large enterprise wins
-- AI platform announcements
-- Partner ecosystem growth
+## Decision Log
 
-## Risks
+| Date | Decision | Reason |
+|---|---|---|
+| | Hold | Orchestration thesis intact |
 
-- AI features become commoditized
-- Workflow displacement
-- Execution slowdown
+## Bull Case
+ServiceNow becomes the enterprise control plane for heterogeneous AI agents.
 
-## Open Questions
-
-- Can orchestration become a durable software layer?
-- How quickly will AI agents increase workflow value?
-- Which industries adopt first?
+## Bear Case
+Large suites absorb orchestration capabilities.
