@@ -3,87 +3,60 @@ id: servicenow
 title: ServiceNow
 type: company
 status: active
-tags: [company, ai, orchestration]
 related:
-  - AI Three Layer Model
-  - Neutral Platform
   - Context Flywheel
+  - Neutral Platform
+  - AI Three Layer Model
 ---
 
 # ServiceNow
 
-## Executive Summary
+## Investment Thesis
 
-Working hypothesis: ServiceNow is emerging as the enterprise AI orchestration layer rather than competing directly as a foundation model provider. Its strength comes from coordinating work across existing systems.
+ServiceNow is primarily an AI orchestration platform rather than a foundation model company.
+Its long-term advantage comes from coordinating enterprise workflows, AI agents, governance,
+and execution across heterogeneous systems.
 
-## Business Overview
+## Core Moats
 
-Originally known for IT Service Management (ITSM), ServiceNow has expanded into:
-- IT Operations
-- Customer Service
-- HR
-- Security Operations
-- Creator Platform
-- AI-powered workflow automation
-
-The common theme is standardizing enterprise workflows.
-
-## AI Strategy
-
-### Positioning
-
-Instead of building the best LLM, ServiceNow aims to become the platform where AI agents operate safely.
-
-Core themes:
-- Agent orchestration
-- Governance
-- Workflow execution
-- Enterprise knowledge
-- Cross-vendor interoperability
-
-## Why This Fits the Neutral Platform Theory
-
-ServiceNow becomes more valuable as additional enterprise systems are connected.
-
-Each integration potentially increases:
-- available context
-- workflow coverage
-- switching costs
-- enterprise trust
-
-This aligns with the Context Flywheel.
-
-## Competitive Advantages
-
-- Deep enterprise relationships
-- Mission-critical workflows
-- Large integration ecosystem
-- Governance capabilities
+- Workflow standardization
+- Deep enterprise integrations
 - High switching costs
+- Governance and audit trails
+- Expanding partner ecosystem
+
+## Context Flywheel
+
+Enterprise workflows
+→ Better operational context
+→ Better AI recommendations
+→ Better business outcomes
+→ Higher customer trust
+→ More workflow adoption
+
+## Evidence Tracker
+
+| Date | Evidence | Impact | Confidence |
+|---|---|---|---|
+| | AI Control Tower adoption | High | Pending |
+| | Action Fabric expansion | High | Pending |
+| | Large strategic partnerships | Medium | Pending |
+
+## Catalyst Checklist
+
+- Quarterly earnings
+- Large enterprise wins
+- AI platform announcements
+- Partner ecosystem growth
 
 ## Risks
 
-- Native orchestration from hyperscalers
-- Faster-than-expected platform convergence
-- Enterprise spending slowdown
-
-## Evidence To Track
-
-- AI Control Tower adoption
-- Agentic AI announcements
-- Major partnerships
-- Remaining performance obligations
-- Subscription revenue growth
-- Large customer expansion
+- AI features become commoditized
+- Workflow displacement
+- Execution slowdown
 
 ## Open Questions
 
-1. Can ServiceNow become the default operating layer for enterprise AI agents?
-2. How much orchestration will remain independent versus embedded in cloud platforms?
-3. Does workflow ownership create a durable moat?
-
-## Related Notes
-
-- [[Context Flywheel]]
-- [[Neutral Platform]]
-- [[AI Three Layer Model]]
+- Can orchestration become a durable software layer?
+- How quickly will AI agents increase workflow value?
+- Which industries adopt first?

@@ -1,9 +1,10 @@
-# Commit 0026
+# Commit 0027
 
-## Added
-- Timeline/Catalyst Tracker.md
-- Timeline/Earnings History.md
-- Decision/Thesis Invalidation Checklist.md
+## Expanded
+- Companies/ServiceNow.md
+
+## Focus
+Converted ServiceNow note into a research-centric company profile with thesis, evidence, catalysts, risks, and open questions.
 
 ## Next
-Integrate company notes with catalyst timelines, evidence references, and scorecards.
+Apply the same structure to Palantir.md and Tesla.md.
