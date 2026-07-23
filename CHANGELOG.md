@@ -1,9 +1,9 @@
-# Commit 0017
+# Commit 0018
 
 ## Added
-- Knowledge/AI Value Chain.md
-- Knowledge/Industry Maps.md
-- Knowledge/AI Ecosystem.md
+- Knowledge/Risk Framework.md
+- Decision/Investment Playbook.md
+- Standards/Portfolio Review Template.md
 
 ## Next
-Create Decision Playbooks, Risk Framework, and Portfolio Review templates.
+Expand core theory documents with real examples and cross-links.
