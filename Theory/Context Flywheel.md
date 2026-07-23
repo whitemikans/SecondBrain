@@ -3,60 +3,98 @@ id: context-flywheel
 title: Context Flywheel
 type: theory
 status: active
-tags: [ai, strategy]
 related:
   - Neutral Platform
   - AI Three Layer Model
+  - ServiceNow
+  - Palantir
+  - Tesla
 ---
 
-# Context Flywheel (Expanded)
+# Context Flywheel
 
-## Definition
+## Executive Summary
 
-Context is the information required to make a high-quality decision at a specific moment.
-Unlike raw data, context combines relationships, timing, objectives, constraints and history.
+Context—not raw data—is the scarce resource in the AI era.
+The companies that continuously acquire, refine, and apply high-quality context
+create a self-reinforcing competitive advantage.
 
-## Flywheel
+## Definitions
 
-1. More operational context
-2. Better AI reasoning
-3. Better decisions
-4. Better outcomes
-5. Greater trust
-6. Access to additional context
+### Data
+Discrete facts with little meaning on their own.
 
-Each cycle reinforces the next.
+### Information
+Organized data describing events or objects.
 
-## Enterprise Example
+### Context
+Information interpreted together with goals, relationships, history,
+constraints, permissions, and timing so that AI or humans can make decisions.
 
-A workflow platform observes approvals, incidents, tickets and business processes.
+## The Flywheel
 
-As AI improves these workflows:
-- customer satisfaction increases
-- users rely on the platform more
-- additional departments adopt it
-- more enterprise context becomes available
+Operational Activity
+→ More Context
+→ Better AI Decisions
+→ Better Outcomes
+→ Higher Trust
+→ Broader Adoption
+→ More Operational Activity
 
-The platform's advantage compounds over time.
+Each loop increases both the quantity and quality of future context.
 
-## Company Mapping
+## Relationship to Other Moats
 
-| Company | Context Source |
+| Traditional Moat | Context Flywheel Effect |
 |---|---|
-| ServiceNow | Enterprise workflows |
-| Palantir | Operational data & ontology |
-| Tesla | Real-world fleet behavior |
-| Micron | Indirect beneficiary via infrastructure |
+| Network Effect | More participants create more context |
+| Switching Cost | Rich historical context is difficult to migrate |
+| Brand | Trust encourages deeper data sharing |
+| Ecosystem | Integrations expand available context |
 
-## Signals
+## Industry Examples
 
-- Expansion across departments
-- Higher workflow coverage
-- Increased customer retention
-- Growing partner ecosystem
+### ServiceNow
+Enterprise workflows generate operational context across departments.
 
-## Failure Modes
+### Palantir
+Ontology transforms operational data into decision-ready context.
 
-- Closed ecosystem limits context.
-- Customers refuse deeper integration.
-- Trust deteriorates after poor outcomes.
+### Tesla
+Vehicles and robots continuously create real-world context.
+
+### Logistics
+Warehouse execution systems improve scheduling and inventory decisions.
+
+### Healthcare
+Clinical workflows improve diagnosis and resource allocation.
+
+### Financial Services
+Transaction context improves fraud detection and risk models.
+
+## Neutral Platform Connection
+
+Neutral platforms maximize context because they connect many heterogeneous
+systems instead of replacing them.
+
+## Evidence to Monitor
+
+- Workflow expansion
+- Integration growth
+- AI adoption rate
+- Customer retention
+- Cross-department usage
+- Ecosystem partnerships
+
+## Thesis Invalidation
+
+Reassess if:
+- AI no longer benefits from richer operational context.
+- Closed ecosystems consistently outperform open orchestration.
+- Context acquisition ceases to compound.
+
+## Open Questions
+
+- How should context quality be measured?
+- Which industries produce the strongest flywheel?
+- Can Physical AI create an even stronger context loop?
