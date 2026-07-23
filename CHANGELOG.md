@@ -1,10 +1,13 @@
-# Commit 0042
+# Commit 0043
 
 ## Added
-- Portfolio/Core Holdings.md
-- Portfolio/Watchlist.md
-- Portfolio/Allocation History.md
-- Portfolio/Investment Journal.md
+- Templates/Earnings Review.md
+- Templates/Company Research.md
+- Templates/News Analysis.md
+- Templates/Weekly Portfolio Review.md
 
 ## Focus
-Added portfolio management layer linking research, conviction, and capital allocation.
+Standardized recurring research workflows to improve consistency and long-term knowledge accumulation.
+
+## Next
+Build automation-ready dashboards that aggregate evidence, KPIs, and portfolio reviews.
