@@ -3,76 +3,77 @@ id: palantir
 title: Palantir
 type: company
 status: active
-tags: [company, ai, decision]
 related:
   - AI Three Layer Model
   - Context Flywheel
+  - Ontology
 ---
 
 # Palantir
 
-## Executive Summary
+## Investment Thesis
 
-Working hypothesis: Palantir is primarily a Layer 1 (Decision) company. Its long-term differentiation is helping organizations transform fragmented data into operational decisions.
+Palantir's durable advantage is not simply AI models but its ability to connect
+enterprise and operational data into a decision system. Ontology provides a
+semantic layer that allows AI to reason over real business entities and actions.
 
-## Business Overview
+## Business Segments
 
-Core platforms:
+### Government
+- Defense
+- Intelligence
+- Public sector
+
+### Commercial
+- Manufacturing
+- Healthcare
+- Energy
+- Financial services
+
+## Core Platforms
+
 - Gotham
 - Foundry
-- AIP (Artificial Intelligence Platform)
-
-The common objective is to connect enterprise data, represent operational reality, and support high-quality decisions.
-
-## AI Strategy
-
-Rather than competing on foundation models alone, Palantir focuses on:
-- Enterprise context
+- AIP
 - Ontology
-- Decision support
-- Operational workflows
-- Secure deployment of AI
 
-## Ontology Thesis
+## Decision Layer Thesis
 
-Ontology provides a structured representation of business entities, relationships, and processes.
-
-Potential benefits:
-- Shared enterprise understanding
-- Explainable reasoning
-- Better agent coordination
-- Consistent decision making
+AI generates options.
+Ontology supplies business context.
+Humans and AI collaborate on high-impact decisions.
 
 ## Competitive Advantages
 
-- Deep integration with customer operations
-- Long implementation history
-- Strong security credentials
-- High switching costs once operationalized
-- Expanding commercial business
+- Deep customer integration
+- Mission-critical deployments
+- High switching costs
+- Strong implementation expertise
+
+## Evidence Tracker
+
+| Date | Evidence | Impact | Confidence |
+|---|---|---|---|
+| | Commercial customer growth | High | Pending |
+| | AIP adoption | High | Pending |
+| | Ontology expansion | High | Pending |
+| | Large government contracts | Medium | Pending |
+
+## Catalysts
+
+- Quarterly earnings
+- New AIP capabilities
+- Commercial expansion
+- Strategic partnerships
 
 ## Risks
 
-- Long sales cycles
-- Dependence on large contracts
-- Increasing competition from cloud vendors
-- Customer hesitation around AI transformation
-
-## Evidence to Track
-
-- Commercial customer growth
-- AIP adoption
-- Remaining deal expansion
-- Large enterprise deployments
-- Management commentary on ontology and agent workflows
+- Government spending cycles
+- Slower commercial adoption
+- Competitive enterprise AI platforms
 
 ## Open Questions
 
-1. Can Ontology become a standard enterprise abstraction layer?
-2. Will enterprises prefer independent decision layers over cloud-native offerings?
-3. How durable is Palantir's competitive advantage as foundation models improve?
-
-## Related Notes
-
-- [[AI Three Layer Model]]
-- [[Context Flywheel]]
+- Can Ontology become an industry standard?
+- Will commercial revenue outpace government growth?
+- How defensible is the decision layer over the next decade?

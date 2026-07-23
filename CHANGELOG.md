@@ -1,10 +1,11 @@
-# Commit 0027
+# Commit 0028
 
 ## Expanded
-- Companies/ServiceNow.md
+- Companies/Palantir.md
 
 ## Focus
-Converted ServiceNow note into a research-centric company profile with thesis, evidence, catalysts, risks, and open questions.
+Aligned the company profile with the standard research format:
+thesis, platforms, competitive advantages, evidence, catalysts, risks and open questions.
 
 ## Next
-Apply the same structure to Palantir.md and Tesla.md.
+Expand Companies/Tesla.md using the same structure.
