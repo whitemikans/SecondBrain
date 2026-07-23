@@ -1,11 +1,9 @@
-# Commit 0008
+# Commit 0009
 
 ## Updated
 
-- Theory/Neutral Platform.md
-- Theory/AI Three Layer Model.md
-- Knowledge/Investment Philosophy.md
+- Companies/ServiceNow.md (expanded)
 
 ## Next
 
-Begin full encyclopedia article for ServiceNow with business model, AI strategy and timeline.
+Expand Palantir into a complete knowledge article covering Ontology, AIP, commercial strategy and decision-layer thesis.
