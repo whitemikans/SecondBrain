@@ -3,56 +3,77 @@ id: nvidia
 title: NVIDIA
 type: company
 status: active
+version: research_v2
 related:
   - AI Memory Thesis
-  - AI Value Chain
   - Semiconductor Playbook
+  - AI Company Evaluation Framework
 ---
 
 # NVIDIA
 
-## Investment Thesis
+## Executive Summary
 
-NVIDIA is the leading AI infrastructure company, combining accelerators, networking,
-software, and ecosystem lock-in into a unified platform.
+NVIDIA is the control point of today's AI infrastructure stack through its
+integration of compute, networking, software, and developer ecosystem.
 
-## Strategic Position
+## Long-term Thesis
 
-- Compute leader
-- CUDA ecosystem
-- AI networking
-- AI software stack
-- Reference architecture
+- AI compute demand continues to expand.
+- CUDA remains the default development platform.
+- Networking and software increase switching costs.
+- Physical AI creates an additional growth vector.
 
-## Competitive Moats
+## Competitive Landscape
 
-- CUDA platform
-- Developer ecosystem
-- Rapid product cadence
-- Full-stack integration
-- Partner network
+| Company | Primary Strength | Relationship |
+|---|---|---|
+| AMD | GPU alternative | Competitive |
+| Broadcom | Networking / ASIC | Complementary & Competitive |
+| TSMC | Manufacturing | Strategic supplier |
+| Micron | Memory | Strategic supplier |
+| SK hynix | HBM | Strategic supplier |
 
-## Key Metrics
+## Evidence Tracker
+
+| Date | Evidence | Impact | Confidence |
+|---|---|---|---|
+| | Blackwell production ramp | High | Pending |
+| | Enterprise AI adoption | High | Pending |
+| | Sovereign AI projects | Medium | Pending |
+
+## KPI Dashboard
 
 - Data Center revenue
-- GPU shipments
-- CUDA adoption
-- Networking growth
+- Networking revenue
 - Gross margin
+- CUDA ecosystem growth
+- Enterprise AI customers
 
-## Catalysts
+## Decision Log
 
-- Blackwell / next-generation platforms
-- Enterprise AI adoption
-- Sovereign AI
-- Physical AI
+| Date | Decision | Reason |
+|---|---|---|
+| | Hold | Structural thesis intact |
 
-## Risks
+## Bull Case
 
-- Hyperscaler custom ASICs
-- Export controls
-- Supply constraints
+AI infrastructure remains supply constrained while software and networking
+expand NVIDIA's moat.
 
-## Open Questions
+## Bear Case
 
-- Can the software ecosystem widen the moat further?
+Custom ASICs and ecosystem fragmentation reduce long-term pricing power.
+
+## Thesis Review Checklist
+
+- Has the structural thesis changed?
+- Is CUDA strengthening?
+- Are networking revenues accelerating?
+- Is enterprise adoption broadening?
+
+## Related Notes
+
+- AI Memory Thesis
+- AI Value Chain
+- Semiconductor Playbook

@@ -1,14 +1,11 @@
-# Commit 0038
+# Commit 0039
 
-## Added
+## Expanded
 - Companies/NVIDIA.md
-- Companies/Broadcom.md
-- Companies/TSMC.md
 
 ## Focus
-Added foundational AI infrastructure company profiles aligned with the repository's
-evaluation framework and theory stack.
+Upgraded NVIDIA into a research-grade company note with evidence tracking,
+competitive landscape, KPI dashboard, decision log, and thesis review workflow.
 
 ## Next
-Deepen these profiles with evidence timelines, scorecards, competitive comparisons,
-and decision logs.
+Apply the same research template to Broadcom and TSMC.
