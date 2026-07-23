@@ -1,11 +1,11 @@
-# Commit 0030
+# Commit 0031
 
 ## Expanded
-- Companies/Micron.md
-- Companies/SK hynix.md
+- Theory/AI Memory Thesis.md
 
 ## Focus
-Integrated the AI Memory Thesis into both company profiles with common research sections.
+Expanded into a comprehensive framework covering architecture, investment implications,
+physical AI, evidence tracking, and thesis invalidation.
 
 ## Next
-Deeply expand AI Memory Thesis with HBM ecosystem, packaging, and Physical AI demand.
+Expand Context Flywheel into a flagship theory document with industry-specific case studies.
