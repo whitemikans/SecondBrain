@@ -1,8 +1,10 @@
-# Commit 0019
+# Commit 0020
 
 ## Updated
-- Theory/Context Flywheel.md
-- Theory/AI Three Layer Model.md
+- Theory/Neutral Platform.md
+
+## Added
+- Knowledge/Company Relationship Map.md
 
 ## Next
-Expand Neutral Platform with ecosystem case studies and create Company Relationship Map.
+Begin building Decision OS with evidence registry and thesis dependency maps.

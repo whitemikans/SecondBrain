@@ -3,33 +3,43 @@ id: neutral-platform
 title: Neutral Platform
 type: theory
 status: active
-tags: [ai, platform, strategy]
-related:
-  - Context Flywheel
-  - AI Three Layer Model
 ---
 
-# Neutral Platform
+# Neutral Platform (Expanded)
 
-## Summary
-A Neutral Platform does not attempt to replace every enterprise system. Instead, it creates value by connecting heterogeneous systems, governing AI agents, and enabling trusted workflow execution.
+## Core Idea
 
-## Design Principles
+A neutral platform maximizes value by connecting existing systems rather than replacing them. The more heterogeneous the environment it can orchestrate, the stronger its strategic position becomes.
 
-1. Vendor agnostic
-2. Open integrations
-3. Governance and auditability
-4. Shared enterprise context
-5. Workflow orchestration
+## Characteristics
 
-## Why Neutrality Matters
+- Vendor agnostic
+- Broad integrations
+- Shared enterprise context
+- Governance
+- Workflow orchestration
+- Security and auditability
 
-Every additional integration increases available context and makes the platform more valuable. This creates a reinforcing relationship with the Context Flywheel.
+## Relationship to Context Flywheel
 
-## Evaluation Checklist
+Neutrality increases access to enterprise context.
+More context improves AI decisions.
+Better outcomes increase customer trust.
+Trust expands platform adoption.
 
-- Integration breadth
-- Ecosystem openness
-- Governance capability
-- Workflow penetration
-- Customer switching costs
+## Case Studies
+
+### ServiceNow
+Acts as an orchestration layer spanning many enterprise systems and AI agents.
+
+### Palantir
+Connects operational data across organizations while preserving decision context.
+
+### Microsoft
+Benefits from a broad ecosystem, though it also operates a proprietary platform. Balance between openness and platform ownership should be monitored.
+
+## Validation Questions
+
+- Are integrations increasing?
+- Are customers connecting more critical workflows?
+- Does governance become a competitive advantage?
