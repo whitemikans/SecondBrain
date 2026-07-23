@@ -1,11 +1,15 @@
-# Commit 0005
+# Commit 0006
 
 ## Added
 
+- Companies/Tesla.md
+- Companies/Micron.md
+- Companies/SK hynix.md
+
+## Updated
+
 - Companies/ServiceNow.md
-- Companies/Palantir.md
-- Standards/Company Template.md
 
 ## Next
 
-Expand ServiceNow and begin Tesla, Micron, SK hynix.
+Expand Context Flywheel and begin DecisionLog structure.

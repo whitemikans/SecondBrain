@@ -2,36 +2,41 @@
 id: servicenow
 title: ServiceNow
 type: company
-status: draft
-tags: [company, ai, layer2]
+status: active
+tags: [company, ai, orchestration]
 related:
-  - AI Three Layer Model
-  - Neutral Platform
-  - Context Flywheel
+- AI Three Layer Model
+- Neutral Platform
+- Context Flywheel
 ---
 
 # ServiceNow
 
 ## Executive Summary
+ServiceNow is tracked as the primary Layer 2 candidate in the current enterprise AI architecture hypothesis. Its long-term value depends on becoming the orchestration, governance, and workflow platform connecting many AI models and enterprise systems.
 
-ServiceNow is evaluated primarily as a Layer 2 (Orchestration) company within the AI Three Layer Model.
+## Business
+- Enterprise workflow platform
+- ITSM, CRM, HR, Security and Operations
+- Expanding AI platform capabilities
 
-## Investment Thesis
+## Long-term Thesis
+- Neutral orchestration across vendors.
+- Enterprise governance for AI agents.
+- Workflow execution layer rather than foundation model provider.
 
-- AI workflow orchestration
-- Enterprise governance
-- Cross-platform integration
-- Growing AI platform capabilities
+## Evidence to Collect
+- AI Control Tower adoption
+- Agent orchestration announcements
+- Partner ecosystem growth
+- Customer expansion
 
-## Questions to Track
+## Risks
+- Platform vendors integrating orchestration natively.
+- Slower enterprise AI adoption.
+- Execution risk.
 
-- AI platform adoption
-- Agent orchestration progress
-- Partnership expansion
-- Enterprise execution quality
-
-## Related Theory
-
-- [[AI Three Layer Model]]
-- [[Neutral Platform]]
+## Related
 - [[Context Flywheel]]
+- [[Neutral Platform]]
+- [[AI Three Layer Model]]
