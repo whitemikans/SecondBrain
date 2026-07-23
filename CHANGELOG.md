@@ -1,11 +1,9 @@
-# Commit 0012
-
-## Updated
-- Companies/Micron.md
-- Companies/SK hynix.md
+# Commit 0013
 
 ## Added
-- Theory/AI Memory Thesis.md
+- Knowledge/AI Investment Framework.md
+- Knowledge/Research Workflow.md
+- Standards/Earnings Review Template.md
 
 ## Next
-Create AI Investment Framework linking theories, companies and decision process.
+Create Portfolio Framework and Conviction Scoring model.
