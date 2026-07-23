@@ -1,15 +1,10 @@
-# Commit 0046
+# Commit 0047
 
 ## Added
-- Metadata/Schema.md
-- Indexes/Companies Index.md
-- Indexes/Theories Index.md
-- Indexes/Evidence Index.md
-- Indexes/Portfolio Index.md
+- Dataview/Company Queries.md
+- Dataview/Portfolio Queries.md
+- Dataview/Evidence Queries.md
+- Maintenance/Review Checklist.md
 
 ## Focus
-Established common metadata standards and index pages to support Obsidian,
-Dataview, and scalable knowledge management.
-
-## Next
-Create Dataview-ready query examples and maintenance workflows.
+Added Dataview-ready query examples and a recurring maintenance checklist to support long-term Obsidian operations.
