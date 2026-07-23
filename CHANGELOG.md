@@ -1,13 +1,12 @@
-# Commit 0043
+# Commit 0044
 
 ## Added
-- Templates/Earnings Review.md
-- Templates/Company Research.md
-- Templates/News Analysis.md
-- Templates/Weekly Portfolio Review.md
+- Dashboard/Evidence Dashboard.md
+- Dashboard/Company KPI Dashboard.md
+- Dashboard/Portfolio Dashboard.md
 
 ## Focus
-Standardized recurring research workflows to improve consistency and long-term knowledge accumulation.
+Introduced dashboard layer for monitoring evidence, KPIs, and portfolio health.
 
 ## Next
-Build automation-ready dashboards that aggregate evidence, KPIs, and portfolio reviews.
+Create automation-ready review workflows linking dashboards with templates and company notes.
